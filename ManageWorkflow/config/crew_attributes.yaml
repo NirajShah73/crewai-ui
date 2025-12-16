@@ -1,0 +1,39 @@
+attributes:
+  - name: name
+    description: The unique name identifier for this crew
+    type: text
+    lines: 1
+    required: true
+    
+  - name: process
+    description: The process type for task execution (sequential, hierarchical, consensus)
+    type: dropdown
+    options: [sequential, hierarchical, consensus]
+    required: true
+    
+  - name: verbose
+    description: Enable detailed logging during execution (true/false)
+    type: checkbox
+    required: false
+    
+  - name: memory
+    description: Enable memory for the crew to remember across executions (true/false)
+    type: checkbox
+    required: false
+    
+  - name: max_rpm
+    description: Maximum requests per minute to prevent rate limiting
+    type: number
+    required: false
+    
+  - name: tasks
+    description: List of task names to include in this crew (one per line)
+    type: text
+    lines: 5
+    required: true
+    
+  - name: task_agents
+    description: Agent assignments for each task (format - task_name:agent_name, one per line)
+    type: text
+    lines: 5
+    required: true

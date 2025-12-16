@@ -1,0 +1,28 @@
+email_task:
+  description: Convert the informal email into a professional format. Input email - {input}
+  expected_output: A professionally formatted email based on the provided informal email
+
+research_task:
+  description: Research the topic '{topic}' and compile key findings, statistics, and relevant information from credible sources
+  expected_output: A comprehensive research report with citations, key insights, and data analysis
+  context: Focus on recent developments and authoritative sources
+
+content_creation_task:
+  description: Write a {content_type} about '{subject}' that is engaging, informative, and tailored to {target_audience}
+  expected_output: Well-structured content with clear sections, compelling narrative, and appropriate tone
+  human_input: false
+
+review_and_edit_task:
+  description: Review the provided content for grammar, clarity, style consistency, and overall effectiveness. Content to review - {content}
+  expected_output: Edited version of the content with tracked changes and improvement suggestions
+  async_execution: false
+
+social_media_post_task:
+  description: Create engaging social media posts for {platform} about '{topic}'. Include relevant hashtags and call-to-action
+  expected_output: Platform-optimized social media posts with hashtags, emojis, and engagement hooks
+  context: Consider platform-specific best practices and character limits
+
+customer_support_task:
+  description: Respond to the customer inquiry with empathy and provide a helpful solution. Customer message - {message}
+  expected_output: Professional and empathetic customer support response that addresses the issue and offers solutions
+  

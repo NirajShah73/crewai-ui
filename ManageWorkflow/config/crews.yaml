@@ -1,0 +1,20 @@
+email_crew:
+  name: Email Processing Crew
+  process: sequential
+  verbose: true
+  tasks: email_task
+  task_agents: email_task:email_assistant
+blogpost_crew:
+  name: blogpost_crew
+  process: sequential
+  verbose: true
+  tasks: 'research_task
+
+    content_creation_task
+
+    review_and_edit_task'
+  task_agents: 'research_task:research_analyst
+
+    content_creation_task:content_writer
+
+    review_and_edit_task:editor'

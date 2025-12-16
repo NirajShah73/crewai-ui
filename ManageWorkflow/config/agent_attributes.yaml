@@ -1,0 +1,43 @@
+attributes:
+  - name: role
+    description: The primary role or title of the agent (e.g., Email Assistant Agent, Research Analyst)
+    type: text
+    lines: 2
+    required: true
+    
+  - name: goal
+    description: The main objective or purpose that the agent is designed to achieve
+    type: text
+    lines: 3
+    required: true
+    
+  - name: backstory
+    description: Background context and expertise that shapes the agent's behavior and knowledge
+    type: text
+    lines: 4
+    required: true
+    
+  - name: verbose
+    description: Whether the agent should provide detailed output during execution (true/false)
+    type: checkbox
+    required: false
+    
+  - name: allow_delegation
+    description: Whether this agent can delegate tasks to other agents (true/false)
+    type: checkbox
+    required: false
+    
+  - name: max_iter
+    description: Maximum number of iterations the agent can perform for a single task
+    type: number
+    required: false
+    
+  - name: max_rpm
+    description: Maximum requests per minute to prevent rate limiting
+    type: number
+    required: false
+    
+  - name: memory
+    description: Enable the agent to remember previous interactions (true/false)
+    type: checkbox
+    required: false

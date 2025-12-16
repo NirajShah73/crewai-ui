@@ -1,0 +1,46 @@
+attributes:
+  - name: description
+    description: Detailed description of what the task should accomplish. Use {variable_name} for dynamic inputs.
+    type: text
+    lines: 4
+    required: true
+    
+  - name: expected_output
+    description: A clear description of what the final result should look like
+    type: text
+    lines: 3
+    required: true
+    
+  - name: context
+    description: Additional context or background information needed to complete the task
+    type: text
+    lines: 3
+    required: false
+    
+  - name: async_execution
+    description: Whether this task should run asynchronously (true/false)
+    type: checkbox
+    required: false
+    
+  - name: output_file
+    description: File path where the task output should be saved
+    type: text
+    lines: 1
+    required: false
+    
+  - name: output_json
+    description: JSON schema or format for structured output
+    type: text
+    lines: 3
+    required: false
+    
+  - name: output_pydantic
+    description: Pydantic model class name for validated output
+    type: text
+    lines: 1
+    required: false
+    
+  - name: human_input
+    description: Whether this task requires human input or approval (true/false)
+    type: checkbox
+    required: false

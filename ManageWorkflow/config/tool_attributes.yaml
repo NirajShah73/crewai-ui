@@ -1,0 +1,40 @@
+attributes:
+  - name: name
+    description: The unique name identifier for this tool
+    type: text
+    lines: 1
+    required: true
+    
+  - name: description
+    description: A clear description of what the tool does and when to use it
+    type: text
+    lines: 3
+    required: true
+    
+  - name: tool_type
+    description: Category of the tool (search, api, file, computation, custom)
+    type: dropdown
+    options: [search, api, file, computation, custom]
+    required: true
+    
+  - name: function_name
+    description: The Python function or method that implements this tool
+    type: text
+    lines: 1
+    required: false
+    
+  - name: parameters
+    description: JSON schema defining the tool's input parameters
+    type: text
+    lines: 4
+    required: false
+    
+  - name: return_direct
+    description: Whether the tool's output should be returned directly to the user (true/false)
+    type: checkbox
+    required: false
+    
+  - name: cache_function
+    description: Enable caching of tool results to improve performance (true/false)
+    type: checkbox
+    required: false

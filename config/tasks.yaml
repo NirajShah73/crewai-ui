@@ -1,0 +1,5 @@
+email_task:
+  description: Convert the informal email into a professional format. Input email
+    - {input}
+  expected_output: A professionally formatted email based on the provided informal
+    email
